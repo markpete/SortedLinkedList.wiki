@@ -7,20 +7,20 @@ In order to compare the performance of several different methods of dealing with
 
 ### Maps ([Javascript Map Type](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map))
 * Map insert 100000 strings: 31ms
-* Map remove 20000 strings: 0ms
+* Map remove 10000 strings: 0ms
 * Map sort time: 1029ms
 
 ### SortedMaps ([collections/sorted-map](http://www.collectionsjs.com/sorted-map))
 * SortedMap insert 100000 strings: 565ms
-* SortedMap remove 30000 strings: 132ms
+* SortedMap remove 10000 strings: 132ms
 * SoredMap sort time: 27ms
 
 ### SortedArray ([collections/sorted-array](http://www.collectionsjs.com/sorted-array))
 * SortedArray insert 100000 strings: 2335ms
-* SortedArray remove 40000 strings: 4120ms
+* SortedArray remove 10000 strings: 4120ms
 * SortedArray sort time: 4ms
 
 ### BasicArray ([Javascript Array using splice to update](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice?v=control))
 * Array insert 100000 strings: 36973ms
-* Array remove 50000 strings: 20004ms
+* Array remove 10000 strings: 20004ms
 * Array sort time: 0ms

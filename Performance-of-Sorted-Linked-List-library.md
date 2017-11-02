@@ -13,7 +13,7 @@ In order to compare the performance of several different methods of dealing with
 ### SortedMaps ([collections/sorted-map](http://www.collectionsjs.com/sorted-map))
 * SortedMap insert 100000 strings: 565ms
 * SortedMap remove 10000 strings: 132ms
-* SoredMap sort time: 27ms
+* SortedMap sort time: 27ms
 
 ### SortedArray ([collections/sorted-array](http://www.collectionsjs.com/sorted-array))
 * SortedArray insert 100000 strings: 2335ms
